@@ -1,6 +1,6 @@
 # Vyhodnocení experimentů PSO
 
-[GitHub](https://github.com/WinterKRALLe/Geneticky-algoritmus-binarni-problem)
+[GitHub](https://github.com/WinterKRALLe/Particle-swarm-optimization-PSO-)
 
 Parametry experimentu: Dimenze = 30, Populace = 30, MaxFES = 10 000, 10 běhů.
 
@@ -49,4 +49,5 @@ Varianta 3 (Ring) byla konzistentní. Udržela diverzitu populace déle, což j�
 
 <p align="center">
   <img alt="" src="./convergence_ackley.png">
+
 </p>
